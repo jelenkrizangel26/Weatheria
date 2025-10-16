@@ -1,0 +1,281 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: url('bg.png') no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh; /* Ensure content is centered and doesn't stretch */
+    overflow: hidden;
+}
+
+/* Logo Styles */
+.logo {
+    display: flex;
+    justify-content: center; /* Center the logo horizontally */
+    width: 100%;
+}
+
+.logo img {
+    width: 130px;
+    height: auto;
+    margin-bottom: 0px; /* Reduce space between the logo and the title */
+}
+
+/* Custom Font */
+@font-face {
+    font-family: 'Stars&Love-BottomHeavy';
+    src: url('Stars&Love-BottomHeavy.ttf') format('truetype'); /* Update the path if needed */
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Title Styles */
+h1 {
+    font-size: 55px;
+    margin-top: 5px; /* Reduce space between the logo and the title */
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-family: 'Stars&Love-BottomHeavy', cursive;
+    text-align: center;
+}
+
+/* Subtitle Styles */
+p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Search Bar Styles */
+.search-bar {
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 20px;
+    width: 300px;
+    border-radius: 25px;
+    border: 1px solid #fff; /* White border */
+    outline: none;
+    font-size: 16px;
+    background-color: transparent; /* Transparent background */
+    color: #fff;
+    text-align: center; /* Center text in the input */
+}
+
+input::placeholder {
+    color: #fff; /* White placeholder text */
+}
+
+/* Enter Button Styles */
+button {
+    padding: 15px 25px;
+    background-color: #005599;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 100%;
+    max-width: 150px;
+    margin-top: 10px; /* Space between the input and the button */
+}
+
+button:hover {
+    background-color: #003366;
+}
+
+/* Modal Styles */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 999; /* On top */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* Disable scrolling */
+    background-color: rgba(0, 0, 0, 0.7); /* Black background with opacity */
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal Content Styles */
+.modal-content {
+    background: linear-gradient(to bottom right, #000000, #003366, #ffffff); /* Gradient from black to dark blue to white */
+    border-radius: 20px;
+    padding: 15px;
+    width: 90%;
+    max-width: 300px;
+    height: 620px;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-y: auto; /* Allow scrolling if content overflows */
+}
+
+/* City Name Styles */
+.modal-content h2 {
+    font-size: 36px;
+    margin: 10px 0;
+    color: #FFD700; /* Bright yellow for city name */
+ under-content-align: center;
+    flex-shrink: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+}
+
+/* Weather Description Styles */
+.modal-content p {
+    font-size: 18px;
+    margin: 5px 0;
+    flex-shrink: 1;
+}
+
+/* Temperature Styles */
+.modal-content h3 {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+/* Weather Icon Styles */
+.modal-content .weather-icon {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto;
+}
+
+/* Forecast Container Styles */
+.modal-content #forecastContainer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+}
+
+/* Enhanced 3-Day Forecast Heading */
+.modal-content #forecast h4 {
+    font-size: 24px;
+    margin-bottom: 5px;
+    color: #FFD700; /* Bright yellow */
+    text-shadow: 1px 1px 2px #000;
+    letter-spacing: 1.5px;
+}
+
+/* Weather Description Styles */
+.modal-content .weather-description {
+    font-size: 15px;
+    padding: 5px 13px;
+    background-color: #007a99; /* Medium blue background */
+    border-radius: 10px;
+    color: #ffffff;
+    display: inline-block;
+    margin: 2px auto 0;
+    max-width: fit-content;
+}
+
+/* Weather Quote Styles */
+.weather-quote {
+    font-size: 16px;
+    margin-top: 10px;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* Add shadow for readability */
+}
+
+/* Forecast Box Styles */
+.forecast-box {
+    background-color: #ffffff; /* White background for the box */
+    border-radius: 10px;
+    padding: 5px;
+    text-align: center;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2); /* Shadow for better visibility */
+    flex: 1;
+    margin: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Forecast Box Image Styles */
+.forecast-box img {
+    width: 60px;
+    height: 60px;
+}
+
+/* Forecast Date Styles */
+.forecast-date {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #4d0000;
+}
+
+/* Forecast Icon Styles */
+.forecast-icon {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 5px;
+}
+
+/* Forecast Temp Styles */
+.forecast-temp {
+    font-size: 16px;
+    color: #4d0000;
+}
+
+.forecast-box p {
+    color: #000; /* Set the text color to black */
+}
+
+/* Close Button */
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    color: #fff;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Ensure icons and text inside modal adjust dynamically */
+.modal-content h2, .modal-content p, .modal-content h3, .modal-content .weather-icon {
+    flex: 0 0 auto;
+    margin: 0 auto; /* Centering */
+}
+
+/* Responsive adjustments for longer text */
+@media (max-width: 300px) {
+    .modal-content h2 {
+        font-size: 28px;
+    }
+
+    .modal-content h3 {
+        font-size: 36px;
+    }
+
+    .modal-content p, .modal-content .weather-description {
+        font-size: 14px;
+    }
+
+    .modal-content .weather-icon {
+        width: 80px;
+        height: 80px;
+    }
+}
